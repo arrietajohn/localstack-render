@@ -1,7 +1,7 @@
 FROM localstack/localstack:latest
 
-# Solo habilitar los 6 servicios requeridos + ssm (demostracion de servicio individual)
-ENV SERVICES=secretsmanager,kms,dynamodb,sns,sqs,s3,ssm
+# Solo habilitar los 6 servicios requeridos inicialmente
+ENV SERVICES=secretsmanager,kms,dynamodb,sns,sqs,s3
 ENV STRICT_SERVICE_LOADING=1
 ENV EAGER_SERVICE_LOADING=0
 ENV SQS_ENDPOINT_STRATEGY=path
