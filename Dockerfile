@@ -1,4 +1,4 @@
-FROM localstack/localstack:4.14.0
+FROM localstack/localstack:latest
 
 # Solo habilitar los 6 servicios requeridos en LocalStack Community
 ENV SERVICES=secretsmanager,kms,dynamodb,sns,sqs,s3
